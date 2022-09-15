@@ -7,3 +7,4 @@
 * Proper fluid rendering
 * Rigid bodies
 * Function queue system for affecting particles from other GameObjects
+* Linux support
