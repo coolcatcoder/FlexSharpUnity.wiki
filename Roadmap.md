@@ -1,8 +1,8 @@
 ## Currently Working On:
-* Function queue system for affecting particles from other GameObjects
+* Flex collider for entities (dots stuff)
 * Mesh collision
 * Creating particles from mesh
-* Trigger volumes
+* Trigger volumes (technically already done but it requires interacting with c-style arrays directly which is not very fun)
 
 ## Coming Eventually:
 * Proper fluid rendering
